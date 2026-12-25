@@ -1,0 +1,16 @@
+{
+  "alert_id": "$ID",
+  "monitor_id": "$ALERT_ID",
+  "alert_cycle_key": "$ALERT_CYCLE_KEY",
+  "title": "$ALERT_TITLE",
+  "text": "$TEXT_ONLY_MSG",
+  "hostname": "$HOSTNAME",
+  "metric": "$ALERT_METRIC",
+  "alert_type": "$ALERT_TYPE",
+  "alert_status": "$ALERT_TRANSITION",
+  "service": "$TAGS[service]",
+  "env": "$TAGS[env]",
+  "tags": "$TAGS",
+  "event_url": "$LINK",
+  "date": "$DATE_POSIX"
+}
